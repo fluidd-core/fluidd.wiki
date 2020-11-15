@@ -6,4 +6,4 @@ Welcome to the fluidd wiki!
 - [[Slicer Uploads|Slicer-Uploads]]
 - [[Printer Setup & Macros|Printer-setup-and-Macros]]
 
-Documentation coming soon.
+Further documentation coming...
