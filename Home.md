@@ -4,6 +4,6 @@ Welcome to the fluidd wiki!
 - How to Update
 - [[File Thumbnails|File-Thumbnails]]
 - [[Slicer Uploads|Slicer-Uploads]]
-- [[Printer Setup & Macros|Printer-Setup-&-Macros]]
+- [[Printer Setup & Macros|Printer-setup-and-Macros]]
 
 Documentation coming soon.
