@@ -4,7 +4,8 @@ Welcome to the fluidd wiki!
 - How to Update
 - File Thumbnails
 - Slicer Uploads
-- Recommended 
-- Recommended Macros
+- Configuration Requirements
+  - Recommended Macros
+  - Printer Setup
 
 Documentation coming soon.
