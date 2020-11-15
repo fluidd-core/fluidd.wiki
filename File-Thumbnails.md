@@ -25,3 +25,5 @@ thumbnails = 48x48, 300x300
 - In the `Small` section add `x: 48, y: 48`, and in the `Large` section add `x: 300, y: 300`
 - The Color override and Bed on Thumbnail options are personal preference, but having the Bed on Thumbnail option unticked looks the best!
 - Now, restart SuperSlicer, slice a file - and take a look at it in Fluidd!
+
+<img src="https://raw.githubusercontent.com/cadriel/fluidd/develop/.github/images/FluiddThumbsExample.png" width="699" />
