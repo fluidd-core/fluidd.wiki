@@ -10,7 +10,9 @@ http://prusa
 ```
 
 Other examples might be;
+
 `192.168.1.50` -> `http://192.168.1.50`.
+
 `ultimaker` -> `http://ultimaker`.
 
 Here's a full example of a moonraker configuration with the above applied;
