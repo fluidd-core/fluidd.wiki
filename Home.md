@@ -1,1 +1,1 @@
-Please see the [docs](http://github.com/cadriel/fluidd/docs/README.md)
+Please see the [docs](../docs/README.md)
