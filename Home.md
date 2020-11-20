@@ -1,1 +1,1 @@
-Please see the [docs](../docs/README.md)
+Please see the [docs](../tree/master/docs/README.md)
