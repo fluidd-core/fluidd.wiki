@@ -27,9 +27,9 @@ config_path: ~/klipper_config
 [authorization]
 enabled: True
 cors_domains:
-  http://*.local             # allows all .local hosts
-  http://app.fluidd.xyz      # allows fluidd.xyz
-  https://app.fluidd.xyz     # allows fluidd.xyz
+  http://*.local
+  http://app.fluidd.xyz
+  https://app.fluidd.xyz
   http://192.168.1.50
   http://ultimaker
   http://prusa
